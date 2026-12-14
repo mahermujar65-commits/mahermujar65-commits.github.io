@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta name="google-site-verification" content="kkCBXJ3EuEsJ7N8BLv1OR7KUCE0zk8L7B0OBsBbzHFQ" />
 <meta charset="utf-8">
+<meta name="google-site-verification" content="kkCBXJ3EuEsJ7N8BLv1OR7KUCE0zk8L7B0OBsBbzHFQ" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Maher Hamid I. Mujar | BSIT portfolio</title>
 <meta name="claude:search" content="A one-page animated IT student portfolio for Maher Hamid I. Mujar, BSIT at STI College Cubao. It has a profile, the MOTOtyres motorcycle workshop web app and contact links, in a minimalist design with a spinning wheel.">
@@ -57,7 +57,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 0}
 <body>
 <div class="glow" aria-hidden="true"></div>
 <div class="wrap">
-<nav aria-label="Main"><span>Maher Mujar</span><div><a href="#profile">Profile</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><span>Maher Mujar</span><div><a href="#profile">Profile</a><a href="#work">Work</a><a href="#contact">Contact</a><button id="theme" type="button" style="margin-left:1.5rem;font:inherit;background:none;color:inherit;border:1px solid var(--line);border-radius:99px;padding:.2rem .9rem;cursor:pointer">Theme</button></div></nav>
 <header class="hero">
 <div>
 <h1><span>Maher Hamid</span><span>I. Mujar</span></h1>
@@ -100,13 +100,19 @@ footer{text-align:center;color:var(--mute);padding:2rem 0}
 <div class="card contact">
 <h2>Let’s work together</h2>
 <p>Reach me about jobs, projects or opportunities.</p>
-<div class="btns"><a class="btn main" href="https://mail.google.com/mail/?view=cm&fs=1&to=mahermujar65@gmail.com" target="_blank" rel="noopener">Email me</a><a class="btn" href="https://github.com/mahermujar65-commits">GitHub</a><a class="btn" href="https://www.linkedin.com/in/maher-mujar-76b299456/">LinkedIn</a></div>
+<div class="btns"><a class="btn main" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=mahermujar65@gmail.com" target="_blank" rel="noopener">Email me</a><a class="btn" href="https://github.com/mahermujar65-commits">GitHub</a><a class="btn" href="https://www.linkedin.com/in/maher-mujar-76b299456/">LinkedIn</a></div>
+<p style="margin:1.5rem 0 0">mahermujar65@gmail.com</p>
 </div>
 </section>
 </main>
 <footer>Maher Hamid I. Mujar, 2026</footer>
 </div>
 <script>
+{const r=document.documentElement,b=document.getElementById('theme');
+const set=t=>{r.dataset.theme=t;b.textContent=t==='dark'?'Light mode':'Dark mode'};
+let t;try{t=localStorage.getItem('theme')}catch(e){}
+set(t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
+b.onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';set(n);try{localStorage.setItem('theme',n)}catch(e){}}}
 if('IntersectionObserver' in window){
 document.documentElement.classList.add('js');
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
