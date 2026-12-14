@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maher Hamid I. Mujar | BSIT portfolio</title>
+<meta name="claude:search" content="A one-page animated IT student portfolio for Maher Hamid I. Mujar, BSIT at STI College Cubao. It has a profile, the MOTOtyres motorcycle workshop web app and contact links, in a minimalist design with a spinning wheel.">
+<meta name="description" content="Portfolio of Maher Hamid I. Mujar, BSIT student at STI College Cubao. See the MOTOtyres motorcycle workshop web app.">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5f9;--ink:#0d1220;--mute:#56607a;--card:#ffffffb3;--line:#0d12201f;--a:#3d4eea;--b:#0a9e9a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#080b14;--ink:#eef1fb;--mute:#98a2bd;--card:#121829a6;--line:#ffffff1a;--a:#8e9bff;--b:#4fe0d0}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#080b14;--ink:#eef1fb;--mute:#98a2bd;--card:#121829a6;--line:#ffffff1a;--a:#8e9bff;--b:#4fe0d0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 Manrope,system-ui,sans-serif;overflow-x:hidden}
+.glow{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(34rem at var(--x,80%) var(--y,15%),color-mix(in srgb,var(--a) 22%,transparent),transparent),radial-gradient(30rem at 5% 90%,color-mix(in srgb,var(--b) 16%,transparent),transparent)}
+.wrap{max-width:66rem;margin:auto;padding:0 1.5rem}
+nav{display:flex;justify-content:space-between;padding:1.5rem 0;font-weight:600}
+nav a{color:var(--mute);text-decoration:none;margin-left:1.5rem}nav a:hover{color:var(--ink)}
+h1,h2,h3{font-family:Sora,system-ui,sans-serif;font-weight:600;line-height:1.1;letter-spacing:-.03em;margin:0 0 1rem}
+h1{font-size:clamp(2.8rem,8vw,5.2rem)}h2{font-size:clamp(1.8rem,4vw,2.6rem)}
+h1 span{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+h1 span+span{animation-delay:.15s;font-weight:300}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;align-items:center;min-height:34rem;padding:2rem 0}
+.lead{color:var(--mute);font-size:1.15rem;max-width:30rem;animation:rise 1s .3s both}
+.btns{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem;animation:rise 1s .45s both}
+.btn{padding:.8rem 1.5rem;border-radius:99px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px color-mix(in srgb,var(--a) 35%,transparent)}
+.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+a:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+.wheel{width:100%;max-width:24rem;margin:auto;animation:rise 1.2s .2s both}
+.wheel svg{display:block;width:100%;fill:none}
+.spin{transform-origin:200px 200px;animation:spin 30s linear infinite}
+.rev{animation-direction:reverse;animation-duration:18s}
+section{padding:6rem 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(1.5rem,5vw,3rem);backdrop-filter:blur(14px)}
+.profile{display:grid;grid-template-columns:auto 1fr;gap:2.5rem;align-items:center}
+.avatar{width:9rem;height:9rem;border-radius:50%;display:grid;place-items:center;font:600 2.6rem Sora,sans-serif;background:linear-gradient(var(--bg),var(--bg)) padding-box,linear-gradient(135deg,var(--a),var(--b)) border-box;border:4px solid transparent}
+dl{display:flex;flex-wrap:wrap;gap:1rem 3rem;margin:1.5rem 0 0}dt{color:var(--mute);font-size:.85rem}dd{margin:0;font-weight:600}
+ul{list-style:none;padding:0;margin:2rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:1.5rem}
+li{border-top:2px solid var(--line);padding-top:1rem;position:relative}
+li::before{content:"";position:absolute;top:-2px;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--a),var(--b));transition:width .4s}
+li:hover::before{width:100%}
+li b{display:block;font-family:Sora,sans-serif}li{color:var(--mute)}li b{color:var(--ink)}
+.contact{text-align:center}.contact .btns{justify-content:center;animation:none}
+footer{text-align:center;color:var(--mute);padding:2rem 0}
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}
+.js .reveal.in{opacity:1;transform:none}
+@keyframes rise{from{opacity:0;transform:translateY(30px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:760px){.hero,.profile{grid-template-columns:1fr}.wheel{max-width:17rem}.profile{text-align:center;justify-items:center}dl{justify-content:center}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="wrap">
+<nav aria-label="Main"><span>Maher Mujar</span><div><a href="#profile">Profile</a><a href="#work">Work</a><a href="#contact">Contact</a></div></nav>
+<header class="hero">
+<div>
+<h1><span>Maher Hamid</span><span>I. Mujar</span></h1>
+<p class="lead">BS Information Technology student at STI College Cubao, preparing to graduate.</p>
+<div class="btns"><a class="btn main" href="#work">See my project</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<div class="wheel" aria-hidden="true">
+<svg viewBox="0 0 400 400">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop style="stop-color:var(--a)"/><stop offset="1" style="stop-color:var(--b)"/></linearGradient></defs>
+<g class="spin"><circle cx="200" cy="200" r="180" stroke="url(#g)" stroke-width="22" stroke-dasharray="4 10"/><circle cx="200" cy="200" r="158" stroke="url(#g)" stroke-width="3"/></g>
+<g class="spin rev" stroke="url(#g)" stroke-width="2"><circle cx="200" cy="200" r="120" stroke-dasharray="190 61"/><path d="M200 80v80M314 163l-76 25M271 297l-47-65M129 297l47-65M86 163l76 25"/><circle cx="200" cy="200" r="40"/></g>
+<circle cx="200" cy="200" r="10" fill="url(#g)"/>
+</svg>
+</div>
+</header>
+<main>
+<section id="profile" class="reveal">
+<div class="card profile">
+<div class="avatar" aria-hidden="true">MM</div>
+<div>
+<h2>Profile</h2>
+<p>I’m Maher, an IT student from STI College Cubao. My featured project is MOTOtyres, a web app for a motorcycle workshop and marketplace.</p>
+<dl><div><dt>Course</dt><dd>BSIT</dd></div><div><dt>School</dt><dd>STI College Cubao</dd></div><div><dt>Featured work</dt><dd>MOTOtyres</dd></div></dl>
+</div>
+</div>
+</section>
+<section id="work" class="reveal">
+<h2>MOTOtyres</h2>
+<p class="lead">A motorcycle workshop and marketplace that riders can use from their phone.</p>
+<ul>
+<li><b>Queue</b>Join the service line from your phone.</li>
+<li><b>Book</b>Set an appointment.</li>
+<li><b>Track</b>Follow your motorcycle live.</li>
+<li><b>Shop</b>Buy parts online.</li>
+<li><b>Earn</b>Collect MOTO-Points.</li>
+</ul>
+<a class="btn main" href="https://mototyres.onrender.com/">Open the live site</a>
+</section>
+<section id="contact" class="reveal">
+<div class="card contact">
+<h2>Let’s work together</h2>
+<p>Reach me about jobs, projects or opportunities.</p>
+<div class="btns"><a class="btn main" href="mailto:mahermujar65@gmail.com">Email me</a><a class="btn" href="https://github.com/mahermujar65-commits">GitHub</a><a class="btn" href="https://www.linkedin.com/in/maher-mujar-76b299456/">LinkedIn</a></div>
+</div>
+</section>
+</main>
+<footer>Maher Hamid I. Mujar, 2026</footer>
+</div>
+<script>
+if('IntersectionObserver' in window){
+document.documentElement.classList.add('js');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
+}
+addEventListener('pointermove',e=>{const s=document.querySelector('.glow').style;s.setProperty('--x',e.clientX+'px');s.setProperty('--y',e.clientY+'px')});
+</script>
+</body>
+</html>
