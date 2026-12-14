@@ -80,6 +80,28 @@ h1 span+span::after{content:"";position:absolute;left:0;right:0;bottom:0;height:
 .wheel{max-width:min(100%,22rem)}
 section{padding:2.5rem 0}
 @media (max-width:760px){.hero{grid-template-columns:1fr}}
+@media (max-width:760px){
+.wrap{padding:0 1.25rem}
+nav{display:grid;grid-template-columns:1fr auto;gap:.75rem;padding:1rem 0;align-items:center}
+nav>div{display:contents}
+nav a{margin:0;font-size:.85rem;grid-row:2}
+nav>span{grid-area:1/1}.sw{grid-area:1/2;margin:0}
+nav>div{display:flex;grid-column:1/-1;flex-wrap:wrap;justify-content:space-between;align-items:center;position:relative}
+nav .sw{position:absolute;right:0;top:-2.6rem}
+.hero{display:flex;flex-direction:column-reverse;align-items:stretch;gap:1.5rem;padding:1rem 0 2rem}
+.wheel{max-width:9rem;margin:0 auto}
+.hero>div:first-child{text-align:center}
+h1{font-size:clamp(2.4rem,13vw,4rem)}h1 span+span{margin:0 auto}
+.lead{font-size:1rem;margin-inline:auto}
+.btns{flex-direction:column;margin-top:1.5rem}.btn{display:block;text-align:center}
+.card{padding:1.5rem;border-radius:20px}
+.profile{grid-template-columns:1fr;gap:1.25rem}.avatar{width:7rem;height:7rem;font-size:2rem}
+#work .btn{justify-self:stretch}
+#work ul{grid-template-columns:1fr 1fr;gap:1rem}
+.certs{grid-template-columns:1fr}
+.contact{display:block;text-align:center}
+footer{text-align:center}
+}
 </style>
 </head>
 <body>
