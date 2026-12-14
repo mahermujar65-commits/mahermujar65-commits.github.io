@@ -7,7 +7,7 @@
 <title>Maher Hamid I. Mujar | BSIT portfolio</title>
 <meta name="claude:search" content="A one-page animated IT student portfolio for Maher Hamid I. Mujar, BSIT at STI College Cubao. It has a profile, the MOTOtyres motorcycle workshop web app and contact links, in a minimalist design with a spinning wheel.">
 <meta name="description" content="Portfolio of Maher Hamid I. Mujar, BSIT student at STI College Cubao. See the MOTOtyres motorcycle workshop web app.">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600;800&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light;--bg:#f3f5f9;--ink:#0d1220;--mute:#56607a;--card:#ffffffb3;--line:#0d12201f;--a:#3d4eea;--b:#0a9e9a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#080b14;--ink:#eef1fb;--mute:#98a2bd;--card:#121829a6;--line:#ffffff1a;--a:#8e9bff;--b:#4fe0d0}}
@@ -58,6 +58,28 @@ footer{text-align:center;color:var(--mute);padding:2rem 0}
 .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
 .cert{padding:1.5rem;transition:transform .3s}.cert:hover{transform:translateY(-6px)}.cert h3{font-size:1.15rem}.cert p{color:var(--mute);margin:0 0 .5rem}.cert a{color:var(--a);font-weight:600}
 @media (max-width:480px){nav{flex-direction:column;gap:.5rem}nav a:first-child{margin-left:0}}
+html{font-size:clamp(16px,.8vw,21px)}
+.wrap{max-width:none;padding:0 clamp(1.25rem,5vw,8rem)}
+.hero{grid-template-columns:1.3fr 1fr;gap:4vw;min-height:80vh}
+h1{font-size:clamp(2.8rem,8.5vw,11rem)}
+.wheel{max-width:min(100%,70vh);margin:0 0 0 auto}
+.lead{max-width:38rem}
+section{padding:4rem 0}
+#work{display:grid;justify-items:start}#work ul{width:100%}
+.contact{text-align:left;display:grid;grid-template-columns:1fr auto;gap:0 3rem;align-items:center}
+.contact h2,.contact p{grid-column:1}.contact .btns{grid-column:2;grid-row:1/span 3;margin:0}
+footer{text-align:left}
+@media (max-width:760px){.hero,.contact{grid-template-columns:1fr}.wheel{margin:auto}.contact .btns{grid-column:1;grid-row:auto;margin-top:1.5rem;justify-content:flex-start}}
+.wheel{max-width:min(70%,16rem);margin:0 auto}
+h1{font-size:clamp(2.6rem,6vw,8rem);font-weight:800;line-height:1.05}
+h1 span+span{font-weight:800;width:max-content;max-width:100%;padding:0 .05em .22em 0;position:relative;background:linear-gradient(90deg,var(--a),var(--b),var(--a)) 0/200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:rise 1s .15s both,shine 5s linear infinite}
+h1 span+span::after{content:"";position:absolute;left:0;right:0;bottom:0;height:.09em;border-radius:99px;background:linear-gradient(90deg,var(--a),var(--b));transform-origin:left;animation:draw 1.2s .7s both}
+@keyframes shine{to{background-position:200% 0}}
+@keyframes draw{from{transform:scaleX(0)}}
+.hero{min-height:0;padding:3rem 0 2rem;grid-template-columns:auto 1fr}
+.wheel{max-width:min(100%,22rem)}
+section{padding:2.5rem 0}
+@media (max-width:760px){.hero{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -72,10 +94,10 @@ footer{text-align:center;color:var(--mute);padding:2rem 0}
 </div>
 <div class="wheel" aria-hidden="true">
 <svg viewBox="0 0 400 400">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop style="stop-color:var(--a)"/><stop offset="1" style="stop-color:var(--b)"/></linearGradient></defs>
-<g class="spin"><circle cx="200" cy="200" r="180" stroke="url(#g)" stroke-width="22" stroke-dasharray="4 10"/><circle cx="200" cy="200" r="158" stroke="url(#g)" stroke-width="3"/></g>
-<g class="spin rev" stroke="url(#g)" stroke-width="2"><circle cx="200" cy="200" r="120" stroke-dasharray="190 61"/><path d="M200 80v80M314 163l-76 25M271 297l-47-65M129 297l47-65M86 163l76 25"/><circle cx="200" cy="200" r="40"/></g>
-<circle cx="200" cy="200" r="10" fill="url(#g)"/>
+<defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="400"><stop style="stop-color:var(--a)"/><stop offset="1" style="stop-color:var(--b)"/></linearGradient></defs>
+<g class="spin"><circle cx="200" cy="200" r="180" stroke="url(#g)" stroke-width="2" stroke-dasharray="300 80"/><circle cx="380" cy="200" r="12" fill="url(#g)"/></g>
+<g class="spin rev"><circle cx="200" cy="200" r="130" stroke="url(#g)" stroke-width="2" stroke-dasharray="3 14"/><circle cx="70" cy="200" r="8" fill="url(#g)"/></g>
+<path d="M162 162l-42 38 42 38M238 162l42 38-42 38M218 148l-36 104" stroke="url(#g)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 </div>
 </header>
