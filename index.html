@@ -52,12 +52,18 @@ footer{text-align:center;color:var(--mute);padding:2rem 0}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (max-width:760px){.hero,.profile{grid-template-columns:1fr}.wheel{max-width:17rem}.profile{text-align:center;justify-items:center}dl{justify-content:center}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+.sw{width:3.2rem;height:1.7rem;border-radius:99px;border:1px solid var(--line);background:var(--card);margin-left:1.5rem;padding:2px;vertical-align:middle;cursor:pointer}
+.sw span{display:grid;place-items:center;width:1.35rem;height:1.35rem;border-radius:50%;background:linear-gradient(135deg,var(--a),var(--b));font-size:.75rem;color:#fff;transition:transform .3s}
+.sw span::after{content:"☀"}.sw[aria-checked="true"] span{transform:translateX(1.45rem)}.sw[aria-checked="true"] span::after{content:"☾"}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1.2rem}
+.cert{padding:1.5rem;transition:transform .3s}.cert:hover{transform:translateY(-6px)}.cert h3{font-size:1.15rem}.cert p{color:var(--mute);margin:0 0 .5rem}.cert a{color:var(--a);font-weight:600}
+@media (max-width:480px){nav{flex-direction:column;gap:.5rem}nav a:first-child{margin-left:0}}
 </style>
 </head>
 <body>
 <div class="glow" aria-hidden="true"></div>
 <div class="wrap">
-<nav aria-label="Main"><span>Maher Mujar</span><div><a href="#profile">Profile</a><a href="#work">Work</a><a href="#contact">Contact</a><button id="theme" type="button" style="margin-left:1.5rem;font:inherit;background:none;color:inherit;border:1px solid var(--line);border-radius:99px;padding:.2rem .9rem;cursor:pointer">Theme</button></div></nav>
+<nav aria-label="Main"><span>Maher Mujar</span><div><a href="#profile">Profile</a><a href="#work">Work</a><a href="#certs">Certificates</a><a href="#contact">Contact</a><button id="theme" class="sw" type="button" role="switch" aria-label="Dark mode"><span></span></button></div></nav>
 <header class="hero">
 <div>
 <h1><span>Maher Hamid</span><span>I. Mujar</span></h1>
@@ -96,6 +102,14 @@ footer{text-align:center;color:var(--mute);padding:2rem 0}
 </ul>
 <a class="btn main" href="https://mototyres.onrender.com/">Open the live site</a>
 </section>
+<section id="certs" class="reveal">
+<h2>Certificates</h2>
+<div class="certs">
+<div class="card cert"><h3>AWS Academy Graduate: Cloud Foundations</h3><p>Amazon Web Services, 20 hours<br>December 2026</p><a href="https://www.credly.com/badges/73f7403d-3c0b-42b5-94de-1616a479f1a9" target="_blank" rel="noopener">Verify on Credly</a></div>
+<div class="card cert"><h3>JavaScript Essentials 2</h3><p>Cisco Networking Academy<br>March 2026</p><a href="https://www.credly.com/badges/463ec17a-717c-436c-9e21-b8a9fea2b556" target="_blank" rel="noopener">Verify on Credly</a></div>
+<div class="card cert"><h3>Java Fundamentals</h3><p>Oracle Academy<br>June 2024</p></div>
+</div>
+</section>
 <section id="contact" class="reveal">
 <div class="card contact">
 <h2>Let’s work together</h2>
@@ -109,7 +123,7 @@ footer{text-align:center;color:var(--mute);padding:2rem 0}
 </div>
 <script>
 {const r=document.documentElement,b=document.getElementById('theme');
-const set=t=>{r.dataset.theme=t;b.textContent=t==='dark'?'Light mode':'Dark mode'};
+const set=t=>{r.dataset.theme=t;b.setAttribute('aria-checked',t==='dark')};
 let t;try{t=localStorage.getItem('theme')}catch(e){}
 set(t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'));
 b.onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';set(n);try{localStorage.setItem('theme',n)}catch(e){}}}
